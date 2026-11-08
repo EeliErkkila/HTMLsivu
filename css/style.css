@@ -1,4 +1,9 @@
-/* /* Sivun perustyyli */
+/* Eelementtien koon laskeminen */
+* {
+    box-sizing: border-box;
+}
+
+/* Sivun perustyyli */
 body {
     margin: 0;
     font-family: Arial, Helvetica, sans-serif;
@@ -128,12 +133,32 @@ a {
 
 /* Sisältöosiot */
 .matkakohteet,
-.suosikit {
+.suosikit
+.matkavinkit
+.yhteystiedot {
     background-color: white;
     padding: 25px;
     border: 1px solid #cccccc;
     border-radius: 10px;
     margin-bottom: 30px;
+}
+
+/* Lake Como videon sisältöalue */
+.lakecomovideo {
+    background-color: white;
+    padding: 25px;
+    border: 1px solid #cccccc;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+/* Lake Como videon koko */
+.lakecomovideo video {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: 800px;
+    border-radius: 10px;
 }
 
 /* Etusivun matkakohteiden Flexbox */
@@ -153,7 +178,6 @@ a {
     padding: 25px;
     border: 1px solid #cccccc;
     border-radius: 10px;
-    box-sizing: border-box;
 }
 
 /* Korttien otsikot */
