@@ -11,6 +11,9 @@ body {
     line-height: 1.6;
     background-color: #f4f4f4;
     color: #222;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 
 /* Otsikot */
@@ -82,8 +85,10 @@ header {
 /* Sivujen pääsisältö */
 main {
     max-width: 1200px;
+    width: 100%;
     margin: 30px auto;
     padding: 20px;
+    flex: 1;
 }
 
 /* Tavalliset linkit */
@@ -133,9 +138,11 @@ a {
 
 /* Sisältöosiot */
 .matkakohteet,
-.suosikit
-.matkavinkit
-.yhteystiedot {
+.suosikit,
+.matkavinkit,
+.yhteystiedot,
+.vertailu,
+.yhteydenotto {
     background-color: white;
     padding: 25px;
     border: 1px solid #cccccc;
@@ -258,3 +265,67 @@ footer {
     padding: 20px;
     margin-top: 30px;
 }
+
+/* Vertailutaulukko */
+.vertailu table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+/* Vertailutaulukon solut */
+.vertaiolu th,
+.vertailu td {
+    padding: 12px;
+    border: 1px solid #cccccc;
+}
+
+/* Vertailutaulukon otsikkosolut */
+.vertailu th {
+    background-color: #315c4c;
+    color: white;
+}
+
+/* Vertailutaulukon rivien hover-tila */
+.vertailu caption {
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+/* Yhteydenottolomakkeen Flexbox-asettelu */
+.yhteydenotto form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 600px;
+}
+
+/* Yhteydenottolomakkeen syötekentät */
+.yhteydenotto input,
+.yhteydenotto select,
+.yhtedenotto textarea {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font: inherit;
+}
+
+/* Yhteydenottolomakkeen nappi */
+.yhteydenotto button {
+    align-self: flex-start;
+    background-color: #315c4c;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 12px;
+    font: inherit;
+    cursor: pointer;
+}
+
+/* Yhteydenottolomakkeen nappi:hover */
+.yhteydenotto button:hover {
+    background-color: #f2c078;
+}
+

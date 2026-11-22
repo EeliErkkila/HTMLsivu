@@ -30,7 +30,8 @@
     <!-- Sivun pääsisältö -->
     <main>
         <section class="yhteystiedot">
-            <h2>Yhteystiedot</h2>
+        <h2>Yhteystiedot</h2>
+
             <p>
                 Ota yhteyttä meihin, jos sinulla on kysyttävää
                 tai haluat lisätietoja palveluistamme.
@@ -39,6 +40,37 @@
                 <li>Sähköposti: <a href="mailto:info@unelmamatkat.fi">info@unelmamatkat.fi</a></li>
                 <li>puhelin: <a href="tel:+358123456789">+358 40 962 6789</a></li>
             </ul>
+            </section>
+
+        <!-- Yhteydenottolomake -->
+        <section class="yhteydenotto">
+            
+            <h2>Ota yhteyttä</h2>
+            
+            <p>Pakolliset kentät on merkitty tähdellä (*).</p>
+            
+            <form action="#" method="get">
+                <label for="nimi">Nimi *</label>
+                <input type="text" id="nimi" name="nimi" minlength="2" maxlength="100" required>
+
+                <label for="sahkoposti">Sähköposti *</label>
+                <input type="email" id="sahkoposti" name="sahkoposti" required>
+
+                <label for="aihe">Viestin aihe *</label>
+                <select id="aihe" name="aihe" required>
+                    <option value="">Valitse aihe</option>
+                    <option value="kysymys">Matkakohteet</option>
+                    <option value="palaute">Matkavinkit</option>
+                    <option value="muut">Muu kysymys</option>
+                </select>
+                
+                <label for="viesti">Viesti *</label>
+                <textarea id="viesti" name="viesti" rows="5" minlength="10" maxlength="500" required></textarea>
+          
+                <button type="submit">Lähetä viesti</button>
+
+                </form>
+
         </section>
     </main>
 
