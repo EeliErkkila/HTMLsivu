@@ -274,7 +274,7 @@ footer {
 }
 
 /* Vertailutaulukon solut */
-.vertaiolu th,
+.vertailu th,
 .vertailu td {
     padding: 12px;
     border: 1px solid #cccccc;
@@ -303,7 +303,7 @@ footer {
 /* Yhteydenottolomakkeen syötekentät */
 .yhteydenotto input,
 .yhteydenotto select,
-.yhtedenotto textarea {
+.yhteydenotto textarea {
     display: block;
     width: 100%;
     padding: 10px;
@@ -327,5 +327,141 @@ footer {
 /* Yhteydenottolomakkeen nappi:hover */
 .yhteydenotto button:hover {
     background-color: #f2c078;
+    color:#222;
 }
 
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+button:focus-visible {
+    outline: 3px solid #315c4c;
+    outline-offset: 3px;
+}
+
+.navbar a:focus-visible {
+    outline-color: #315c4c;
+}
+
+/* Tablettien ja pienempien näyttöjen asettelu */
+@media (max-width: 768px) {
+
+    /* Navigaation Flexbox-asettelu pienemmillä näytöillä */
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar ul {
+        gap: 15px;
+    }
+   
+/* Hero-osio pienemmillä näytöillä */
+    .hero {
+        min-height: 400px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    /*Sivujen pääsisältö */
+    main {
+        padding: 15px;
+    }
+
+    /* Matkakohteiden esittelyt */
+    .kohde-esittely,
+    .kohde-esittely:nth-child(even) {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .kohde-esittely figure,
+    .kohde-teksti {
+        width: 100%;
+    }
+}
+
+/* Pienimmät näytöt (esim. puhelimet) */
+@media (max-width: 480px) {
+
+    /* Fonttikoko pienemmillä näytöillä */
+    body {
+        font-size: 16px;
+    }
+
+    /*Navigaatio*/
+    header {
+        padding: 15px;
+    }
+
+    .navbar ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    /* Hero-osio pienemmillä näytöillä */
+    .hero {
+        min-height: 300px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .hero-content {
+        padding: 15px;
+    }
+
+    .kohteet-container {
+        flex-direction: column;
+    }
+
+    .kohde {
+        flex: auto;
+        padding: 15px;
+    }
+
+    /* Kohdesivun esittely pienemmillä näytöillä */
+    .kohde-esittely {
+        padding: 15px;
+    }
+
+    .kohde-esittely img {
+        height: 200px;
+    }
+
+    /* Sisältöosiot pienemmillä näytöillä */
+    .matkakohteet,
+    .suosikit,
+    .matkavinkit,
+    .yhteystiedot,
+    .vertailu,
+    .yhteydenotto,
+    .lakecomovideo {
+        padding: 15px;
+    }
+
+    /* Vertailutaulukon solujen pienempi padding ja fonttikoko */
+    .vertailu th,
+    .vertailu td {
+        padding: 6px;
+        font-size: 14px;
+        overflow-wrap: anywhere;
+    }
+
+    /* Yhteydenottolomakkeen syötekenttien pienempi padding */
+    .yhteydenotto form {
+        max-width: 100%;
+    }
+
+    /* Yhteystietojen linkkien sanan katkaisu */
+    .yhteystiedot a {
+        overflow-wrap: anywhere;
+    }
+}
